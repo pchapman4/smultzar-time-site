@@ -43,4 +43,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Contact
 
-If you have any questions about this policy, email **CONTACT_EMAIL**.
+If you have any questions about this policy, email **paul_chapman@hotmail.com**.
