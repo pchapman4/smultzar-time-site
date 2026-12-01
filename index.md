@@ -4,10 +4,10 @@ title: Smultzar Time — Support
 
 # Smultzar Time
 
-**A clock that melts and bends.** Smultzar Time shows the time on a surreal, melting clock in
-a dreamlike landscape. Choose a *day profile* and the clock quietly runs ahead or behind
+**A clock that melts and stretches.** Smultzar Time shows the time on a surreal, melting clock in
+a dreamlike landscape. Choose a *day profile* to suit your mood and the clock quietly runs ahead or behind
 real time through the day, so the hours you want more of last longer and the ones you want
-less of slip by, while still arriving at the right time.
+less of slip by, while still arriving at the right time. Tailor work, play and sleep time as you wish. If you look closely the gaps between the hours are shorter or longer giving you the day you need.
 
 ## Getting started
 
@@ -40,4 +40,4 @@ No. See the [privacy policy](privacy).
 
 ## Contact
 
-For help, questions or suggestions, email **CONTACT_EMAIL**.
+For help, questions or suggestions, email **paul\_chapman@hotmail.com**.
